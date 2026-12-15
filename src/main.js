@@ -1734,7 +1734,8 @@ function buildPanel() {
     + '<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>. '
     + '<a href="' + import.meta.env.BASE_URL + 'THIRD_PARTY_LICENSES.txt" target="_blank" rel="noopener">Pełne licencje</a>. '
     + 'Kod: <a href="https://github.com/kamil-czurak/swiatlocien" target="_blank" rel="noopener">GitHub (MIT)</a>. '
-    + 'Autor: <a href="https://czurak.ai/" target="_blank" rel="noopener">Kamil Czurak - czurak.ai</a>.';
+    + 'Autor: <a href="https://czurak.ai/" target="_blank" rel="noopener">Kamil Czurak - czurak.ai</a>. '
+    + '<a href="https://czurak.ai/projekty/swiatlocien/" target="_blank" rel="noopener">Jak powstało (case study)</a>.';
   tail.append(cr);
   body.append(tail);
 
