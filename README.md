@@ -25,8 +25,9 @@ and what color the shadow picks up from the surroundings. Photo references never
 This tool gives you a 3D head under a light you control, plus a simplified "value study" view of the same pose,
 so you can study the big shadow shapes before you paint.
 
-It was built in one day for an artist who asked for "a Photoshop plugin or a website with sliders: a head,
-a sphere, light and shadow, colored reflected light" - read the [case study on czurak.ai](https://czurak.ai/projekty/).
+It was built for an illustrator who asked for "a Photoshop plugin or a website with sliders: a head,
+a sphere, light and shadow, colored reflected light". Plugins like that cost 30-40 EUR a month, so she got her own
+browser tool instead - read the [case study on czurak.ai](https://czurak.ai/projekty/swiatlocien/).
 
 ## Features
 
@@ -92,6 +93,7 @@ Requires Node.js 18+.
 albo kuli, widzisz plamy światła i cienia (2-5 tonów), płaszczyzny głowy, światło odbite w kolorze otoczenia
 i gotową paletę: światło, półton, cień własny, odbicie, cień rzucany. Obraz zapisujesz jako PNG albo kopiujesz
 i wklejasz w Photoshopie. Bez konta i bez instalacji: [swiatlocien.czurak.ai](https://swiatlocien.czurak.ai).
+Jak powstało i dlaczego zamiast wtyczki w abonamencie: [case study na czurak.ai](https://czurak.ai/projekty/swiatlocien/).
 
 ## Author
 
