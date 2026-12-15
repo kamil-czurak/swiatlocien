@@ -1,0 +1,26 @@
+{
+  "name": "swiatlocien",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Free, open-source browser-based 3D lighting reference for artists - light and shadow (chiaroscuro) study on heads, skulls and spheres.",
+  "license": "MIT",
+  "author": "Kamil Czurak (https://czurak.ai)",
+  "homepage": "https://swiatlocien.czurak.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kamil-czurak/swiatlocien.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5181"
+  },
+  "dependencies": {
+    "meshoptimizer": "^1.3.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}

@@ -1,0 +1,88 @@
+Third-party licenses - Swiatlocien (https://github.com/kamil-czurak/swiatlocien)
+================================================================================
+
+The application source code is MIT-licensed (see LICENSE in the repository).
+This file lists third-party works shipped with the application.
+
+3D MODELS (public/models/)
+--------------------------
+
+1. LeePerrySmith.glb, LeePerrySmith_normal.jpg
+   "Infinite, 3D Head Scan" by Lee Perry-Smith (http://www.ir-ltd.net/),
+   licensed under Creative Commons Attribution 3.0 Unported
+   (https://creativecommons.org/licenses/by/3.0/).
+   Based on a work at www.triplegangers.com.
+   Files obtained from the three.js repository
+   (https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith).
+   LeePerrySmith_normal.jpg = Infinite-Level_02_Tangent_SmoothUV.jpg from the
+   same folder, renamed. Changes: none (both files byte-identical to the source).
+
+2. skull.glb
+   "Skull" by Vladimir Petkovic, CC0 1.0
+   (https://creativecommons.org/publicdomain/zero/1.0/),
+   from KhronosGroup glTF-Sample-Assets, Models/ScatteringSkull
+   (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ScatteringSkull).
+   Changes: geometry only (positions + indices), simplified with gltfpack.
+
+3. head_realistic.glb, head_stylized.glb, bust_female.glb, bust_male.glb,
+   planar_head.glb, planar_skull.glb
+   Human Base Meshes asset bundle v1.4.1 by Blender Studio and the Blender
+   community (https://download.blender.org/demo/asset-bundles/human-base-meshes/).
+   The bundle states: "All provided assets are public domain under the CC0
+   license." (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/).
+   The bundle file also contains a text block: "The Rain Rig is released under
+   the Creative Commons Attribution 4.0 license. The attribution is Blender
+   Foundation | cloud.blender.org" - credited here as a precaution.
+   Changes: exported as geometry only with tools/bl_export.py (multires applied,
+   busts cropped above the chest), simplified with gltfpack.
+
+JAVASCRIPT LIBRARIES (bundled into the built site)
+--------------------------------------------------
+
+== three 0.170.0 (MIT)
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+== meshoptimizer 1.3.0 (MIT)
+
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

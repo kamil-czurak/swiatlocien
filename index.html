@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Światłocień - darmowe narzędzie 3D do nauki światłocienia (głowa, czaszka, kula)</title>
+  <meta name="description" content="Darmowe narzędzie 3D do nauki światłocienia: głowa, czaszka i kula, światło odbite, plamy walorowe, płaszczyzny i eksport do Photoshopa. W przeglądarce." />
+  <link rel="canonical" href="https://swiatlocien.czurak.ai/" />
+  <meta name="author" content="Kamil Czurak" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Światłocień - narzędzie 3D do nauki światłocienia" />
+  <meta property="og:description" content="Głowa, czaszka i kula w świetle, które ustawiasz sam: plamy walorowe, płaszczyzny, paleta kolorów i eksport do Photoshopa. Za darmo, w przeglądarce." />
+  <meta property="og:url" content="https://swiatlocien.czurak.ai/" />
+  <meta property="og:image" content="https://swiatlocien.czurak.ai/og.png" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Światłocień",
+    "alternateName": "Swiatlocien - 3D lighting reference for artists",
+    "url": "https://swiatlocien.czurak.ai/",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Web browser",
+    "inLanguage": "pl",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PLN" },
+    "license": "https://opensource.org/licenses/MIT",
+    "codeRepository": "https://github.com/kamil-czurak/swiatlocien",
+    "author": { "@type": "Person", "@id": "https://czurak.ai/o-mnie/#kamil-czurak", "name": "Kamil Czurak", "url": "https://czurak.ai/" }
+  }
+  </script>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <main id="stage">
+      <canvas id="c"></canvas>
+      <div id="split-labels" aria-hidden="true"><span>Kolor</span><span>Plamy</span></div>
+      <div id="marks" aria-hidden="true"></div>
+      <div id="hint"></div>
+      <div id="loading" hidden>Wczytuję model...</div>
+      <div id="busy" hidden><span class="spin"></span>Liczę płaszczyzny...</div>
+      <div id="toast" role="status" aria-live="polite"></div>
+    </main>
+    <aside id="panel" aria-label="Ustawienia"></aside>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
