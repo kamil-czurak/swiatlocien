@@ -1,13 +1,22 @@
-# Swiatlocien - free 3D lighting reference for artists
+# Swiatlocien - free 3D lighting reference tool for artists (head, skull, sphere)
 
-**Free, open-source, browser-based 3D lighting reference for drawing and painting.**
-Light a head, a skull or a sphere the way you want, see the light and shadow shapes (chiaroscuro),
+**Free, open-source 3D lighting reference tool that runs online in your browser.**
+A head lighting reference and 3D head reference for drawing and painting: light a head, a skull or a sphere
+the way you want, see the light and shadow shapes (chiaroscuro), switch to a value study or to the planes of the head,
 pick the colors of light, halftone, core shadow and reflected light, and paste the render straight into Photoshop.
 
 **Live demo: [swiatlocien.czurak.ai](https://swiatlocien.czurak.ai)** - no account, no install, works on desktop, tablet and phone.
 Interface in Polish ("swiatlocien" = Polish for chiaroscuro / light and shadow).
 
-![Lighting reference: realistic head scan with key light and teal reflected light](docs/screenshot-color.jpg)
+![3D head lighting reference: realistic head scan with warm key light and teal reflected light](docs/screenshot-color.jpg)
+
+## What you can use it for
+
+- **Portrait lighting practice** - Rembrandt, loop, butterfly, side light, top light, under light, backlight.
+- **Value study (notan)** - 2-5 tone light and shadow shapes before you paint.
+- **Planes of the head** - an Asaro-style planar head, or any head turned into flat planes, under any light.
+- **Color study** - colors of light, halftone, core shadow, reflected light and cast shadow, ready to pick.
+- **Quick reference for a painting** - set the light, export PNG or copy it into Photoshop as a layer.
 
 ## Why
 
@@ -17,7 +26,7 @@ This tool gives you a 3D head under a light you control, plus a simplified "valu
 so you can study the big shadow shapes before you paint.
 
 It was built in one day for an artist who asked for "a Photoshop plugin or a website with sliders: a head,
-a sphere, light and shadow, colored reflected light" - see the [case study](https://czurak.ai/projekty/).
+a sphere, light and shadow, colored reflected light" - read the [case study on czurak.ai](https://czurak.ai/projekty/).
 
 ## Features
 
@@ -26,7 +35,7 @@ a sphere, light and shadow, colored reflected light" - see the [case study](http
 - **Lights:** key light, reflected (bounce) light with its own color, rim / back light, cast shadows with adjustable softness.
 - **Lighting presets:** Rembrandt, loop, butterfly (Paramount), side, top, under, backlight, flat.
 - **Value study (notan):** 2-5 tone light and shadow shapes, and a side-by-side view (color + values).
-- **Planes of the head:** turn any head into flat planes with one button (Asaro-head style), with a slider for plane size.
+- **Planes of the head 3D model:** turn any head into flat planes with one button (Asaro-head style), with a slider for plane size.
 - **Construction lines** on the form.
 - **Automatic palette:** light, halftone, core shadow, reflected light, cast shadow - with HEX / RGB / HSB codes.
 - **Color picker (eyedropper)** on the render and a custom HSB color wheel.
@@ -34,9 +43,9 @@ a sphere, light and shadow, colored reflected light" - see the [case study](http
 - **Saved setups** in the browser and as JSON files.
 - **Private by design:** a static site - no backend, no accounts, no tracking; settings stay in your browser (localStorage).
 
-![Side-by-side view: color render and two-tone value study of the same head](docs/screenshot-side-by-side.jpg)
+![Value study tool: color render next to a two-tone light and shadow (notan) study of the same head](docs/screenshot-side-by-side.jpg)
 
-![Planar head (planes of the head) under Rembrandt-style light](docs/screenshot-planes.jpg)
+![Planes of the head 3D model: planar head with warm key light and teal reflected light](docs/screenshot-planes.jpg)
 
 ## Tech stack
 
@@ -79,7 +88,7 @@ Requires Node.js 18+.
 
 ## Po polsku
 
-**Światłocień** to darmowe narzędzie do nauki światłocienia w przeglądarce. Ustawiasz światło na głowie, czaszce
+**Światłocień** to darmowe narzędzie do nauki światłocienia w przeglądarce i model głowy 3D do rysowania. Ustawiasz światło na głowie, czaszce
 albo kuli, widzisz plamy światła i cienia (2-5 tonów), płaszczyzny głowy, światło odbite w kolorze otoczenia
 i gotową paletę: światło, półton, cień własny, odbicie, cień rzucany. Obraz zapisujesz jako PNG albo kopiujesz
 i wklejasz w Photoshopie. Bez konta i bez instalacji: [swiatlocien.czurak.ai](https://swiatlocien.czurak.ai).
